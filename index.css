@@ -1,0 +1,25 @@
+ .u-section-1 {
+  filter: none;
+  min-height: 730px;
+}
+
+.u-section-1 .u-image-1 {
+  filter: none;
+  height: 754px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.u-section-1 .u-btn-1 {
+  margin: -559px auto 60px -286px;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-image-1 {
+    inset: auto;
+  }
+
+  .u-section-1 .u-btn-1 {
+    margin-left: 0;
+  }
+}
